@@ -19,6 +19,7 @@ Your favorite Pixel-Art resources supplier. We specialize in freeware distributi
 - [External Resources](#external-resources)
     - [Color Tools](#color-tools)
         - [PaletteMaker](#palettemaker)
+        - [Pixel Art Palette Generator](#pixel-art-palette-generator)
 
 <!-- /MarkdownTOC -->
 
@@ -93,12 +94,17 @@ A free browser tool for resizing existing sprites. Use nearest-neighbor at whole
 
 ### PaletteMaker
 
-- https://github.com/wqferr/palette-maker
+- <https://github.com/wqferr/palette-maker>
 
 A tool to create color palettes, designed with Pixel Art in mind. PaletteMaker uses HSV color space and offers some nice functionality to quickly create color ramps via an intuitive keyboard-oriented interface.
 
 The app is fully standalone and cross-platform, created using [LÖVE] engine (Lua).
 
+### Pixel Art Palette Generator
+
+- <https://tjhayesbooks.com/pixel-art-palette-generator/>
+
+A free browser tool that builds hue-shifted colour ramps from a base colour, with greyscale and dither previews. Exports to PNG, GPL, HEX, PAL, ACT and paint.net.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS                                
